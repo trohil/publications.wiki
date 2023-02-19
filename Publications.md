@@ -1,16 +1,29 @@
 ## TDWI Publications
-*[Developing a New Generation of Pi-Shaped Human Resources](https://tdwi.org/research/2021/06/adv-all-bi-all-business-intelligence-journal-volume-26-number-1.aspx)
-*[Ten Mistakes to Avoid when Building Your Data Science Career](https://tdwi.org/research/2021/06/adv-all-ten-mistakes-to-avoid-when-building-your-data-science-career.aspx)
-*[Reducing Friction for Continuous Intelligence](https://tdwi.org/research/2019/12/adv-all-dwt-all-business-intelligence-journal-volume-24-number-2.aspx)
-*[BI Expert’s Perspective: Have We Finally Gotten Self-Service Right?](https://tdwi.org/research/2018/06/bi-all-dq-all-pm-all-business-intelligence-journal-volume-23-number-1.aspx)
-*[Ten Mistakes to Avoid When Adopting Advanced Analytics](https://tdwi.org/research/2017/11/adv-all-ten-mistakes-to-avoid-when-adopting-advanced-analytics/asset.aspx)
-*[Fighting Fraud with Advanced Analytics](https://membercommunity.tdwi.org/servlet/JiveServlet/downloadBody/1421-102-2-1381/TDWI_BIJ_V21n4_web.pdf)
-*[Stream Intelligence: Taking Tips from Social Media](https://tdwi.org/research/2016/03/business-intelligence-journal-vol-21-no-1/asset.aspx?tc=assetpg)
-*[Fire Up Your Social Media Strategy with Big Data Analytics and Python](https://tdwi.org/~/media/356D722EF0DA44F6B195BDC22B05EB98.pdf)
-*[BI Experts’ Perspective: Projecting ROI for Analytics](https://tdwi.org/research/2018/06/bi-all-dq-all-pm-all-business-intelligence-journal-volume-23-number-1.aspx)
-*[]()
-*[]()
-*[]()
+* [Developing a New Generation of Pi-Shaped Human Resources](https://tdwi.org/research/2021/06/adv-all-bi-all-business-intelligence-journal-volume-26-number-1.aspx)
+* [Ten Mistakes to Avoid when Building Your Data Science Career](https://tdwi.org/research/2021/06/adv-all-ten-mistakes-to-avoid-when-building-your-data-science-career.aspx)
+* [Reducing Friction for Continuous Intelligence](https://tdwi.org/research/2019/12/adv-all-dwt-all-business-intelligence-journal-volume-24-number-2.aspx)
+* [BI Expert’s Perspective: Have We Finally Gotten Self-Service Right?](https://tdwi.org/research/2018/06/bi-all-dq-all-pm-all-business-intelligence-journal-volume-23-number-1.aspx)
+* [Ten Mistakes to Avoid When Adopting Advanced Analytics](https://tdwi.org/research/2017/11/adv-all-ten-mistakes-to-avoid-when-adopting-advanced-analytics/asset.aspx)
+* [Fighting Fraud with Advanced Analytics](https://membercommunity.tdwi.org/servlet/JiveServlet/downloadBody/1421-102-2-1381/TDWI_BIJ_V21n4_web.pdf)
+* [Stream Intelligence: Taking Tips from Social Media](https://tdwi.org/research/2016/03/business-intelligence-journal-vol-21-no-1/asset.aspx?tc=assetpg)
+* [Fire Up Your Social Media Strategy with Big Data Analytics and Python](https://tdwi.org/~/media/356D722EF0DA44F6B195BDC22B05EB98.pdf)
+* [BI Experts’ Perspective: Projecting ROI for Analytics](https://tdwi.org/research/2018/06/bi-all-dq-all-pm-all-business-intelligence-journal-volume-23-number-1.aspx)
+* [Bridging the Analytics Skill Gap with Crowdsourcing](http://tdwi.org/research/2014/06/business-intelligence-journal-vol-19-no--2/asset.aspx?tc=assetpg)
+* [Watson and Siri: The Rise of the BI Smart Machine](http://tdwi.org/research/2014/03/business-intelligence-journal-vol-19-no-1/asset.aspx?tc=assetpg)
+* [Dynamic Pricing: The Future of Customer-Centric Retail](http://tdwi.org/research/best-of-business-intelligence/tdwis-best-of-business-intelligence-volume-11/asset.aspx?tc=assetpg)
+* [Behavior Based Budget Management Using Predictive Analytics](http://tdwi.org/research/2013/03/business-intelligence-journal-vol-18-no-1.aspx?tc=page0)
+* [The 2020 Workplace and the Evolution of Business Intelligence](http://tdwi.org/research/best-of-business-intelligence/tdwis-best-of-business-intelligence-volume-10/asset.aspx)
+* [Context-Enabled Business Intelligence](http://tdwi.org/research/2012/06/business-intelligence-journal-vol-17-no-2/asset.aspx)
+* [The 2020 Workplace and the Evolution of Business Intelligence](http://tdwi.org/research/2012/03/business-intelligence-journal-vol-17-no-1/asset.aspx?tc=assetpg)
+* [BI Experts Perspective: Requirements for Predictive Analytics](http://tdwi.org/research/2012/03/business-intelligence-journal-vol-17-no-1/asset.aspx?tc=assetpg)
+* [How Gamification Will Change Business Intelligence](http://tdwi.org/research/best-of-business-intelligence/tdwis-best-of-business-intelligence-volume-9/asset.aspx?tc=assetpg&LCSKey=ad9d31a7-fddc-43b9-a371-c4336565dc31)
+* [How Gamification Will Change Business Intelligence](http://tdwi.org/research/2011/06/business-intelligence-journal-vol-16-no-2/asset.aspx?tc=assetpg)
+* [Learning Competitive Intelligence from a Bunch of Screwballs](http://tdwi.org/research/best-of-business-intelligence/tdwis-best-of-business-intelligence-volume-8/asset.aspx?tc=assetpg)
+* [Social Intelligence: The Next Generation of Business Intelligence](http://tdwi.org/research/2010/09/business-intelligence-journal-vol-15-no-3/asset.aspx?tc=assetpg)
+
+## Crosstalk
+* [Cyber in the Cloud](http://www.crosstalkonline.org/storage/issue-archives/2012/201211/201211-0-Issue.pdf)
+* [Power and Influence Charting: The Google Way](http://www.crosstalkonline.org/issues/julyaug-2011.html)
 
 ## TDWI Blog
 * [Three Models Leading the Neural Network Revolution](https://tdwi.org/articles/2023/02/13/adv-all-three-models-leading-neural-network-revolution.aspx)
@@ -81,8 +94,6 @@
 * [Data Hunting: Mastering the Big Data Challenge](https://tdwi.org/articles/2016/02/09/mastering-the-big-data-challenge.aspx)
 * [The First Step Is the Hardest: The Path to Advanced Analytics](https://tdwi.org/articles/2016/02/01/path-to-advanced-analytics.aspx)
 
-
-
 ##LinkedIn Blog
-*[Business Technology, for the Win - Nearshoring](https://www.linkedin.com/pulse/business-technology-win-nearshoring-troy-hiltbrand)
-*[Business Technology, for the Win - Data Warehouse](https://www.linkedin.com/pulse/business-technology-win-data-warehouse-troy-hiltbrand)
+* [Business Technology, for the Win - Nearshoring](https://www.linkedin.com/pulse/business-technology-win-nearshoring-troy-hiltbrand)
+* [Business Technology, for the Win - Data Warehouse](https://www.linkedin.com/pulse/business-technology-win-data-warehouse-troy-hiltbrand)
