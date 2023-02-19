@@ -133,4 +133,4 @@
 * [Business Technology, for the Win - Data Warehouse](https://www.linkedin.com/pulse/business-technology-win-data-warehouse-troy-hiltbrand)
 
 ## Accelerance Blog
-[Managing Risk across a Turbulent World: The Power of All-sourcing](https://www.accelerance.com/blog/all-sourcing-to-manage-in-turbulent-times)
+* [Managing Risk across a Turbulent World: The Power of All-sourcing](https://www.accelerance.com/blog/all-sourcing-to-manage-in-turbulent-times)
