@@ -95,6 +95,11 @@
 * [The First Step Is the Hardest: The Path to Advanced Analytics](https://tdwi.org/articles/2016/02/01/path-to-advanced-analytics.aspx)
 
 ## LinkedIn Blog
+* [How will the Role of the CIO Evolve in 2023?](https://www.linkedin.com/pulse/how-role-cio-evolve-2023-troy-hiltbrand/)
+* [How to Get Off on the Right Foot as a CIO](https://www.linkedin.com/pulse/how-get-off-right-foot-cio-troy-hiltbrand/)
+* [How to Become More Strategy-Minded?](https://www.linkedin.com/pulse/how-become-more-strategy-minded-troy-hiltbrand/)
+* [How to Measure Success with OKRs, KPIs, and ODMs](https://www.linkedin.com/pulse/how-measure-success-okrs-kpis-odms-troy-hiltbrand/)
+* [Top 10 Skills For Today's CIO](https://www.linkedin.com/pulse/top-10-skills-todays-cio-troy-hiltbrand/)
 * [How to Choose the Right Mobile Development Framework](https://www.linkedin.com/pulse/how-choose-right-mobile-development-framework-troy-hiltbrand/)
 * [What is the Potential Impact of a Data Breach?](https://www.linkedin.com/pulse/what-potential-impact-data-breach-troy-hiltbrand/)
 * [How to Get Started with Data Literacy](https://www.linkedin.com/pulse/how-get-started-data-literacy-troy-hiltbrand/)
