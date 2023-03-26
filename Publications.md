@@ -128,7 +128,7 @@
 * [Business Technology, for the Win - Cloud Databases](https://www.linkedin.com/pulse/business-technology-win-cloud-databases-troy-hiltbrand/)
 * [Business Technology, for the Win - Data Privacy](https://www.linkedin.com/pulse/business-technology-win-data-privacy-troy-hiltbrand/)
 * [Jazz Up Your Daily Meeting with Brackets](https://www.linkedin.com/pulse/jazz-up-your-daily-meeting-brackets-troy-hiltbrand/)
-* [https://www.linkedin.com/pulse/business-technology-win-customer-relation-crm-troy-hiltbrand/](https://www.linkedin.com/pulse/business-technology-win-customer-relation-crm-troy-hiltbrand/)
+* [Business Technology, for the Win - Customer Relation Management (CRM)](https://www.linkedin.com/pulse/business-technology-win-customer-relation-crm-troy-hiltbrand/)
 * [Business Technology, for the Win - Zero Trust Architecture](https://www.linkedin.com/pulse/business-technology-win-zero-trust-architecture-troy-hiltbrand/)
 * [Business Technology, for the Win - Digital Commerce Payments](https://www.linkedin.com/pulse/business-technology-win-digital-commerce-payments-troy-hiltbrand/)
 * [Business Technology, for the Win - Cybersecurity](https://www.linkedin.com/pulse/business-technology-win-cybersecurity-troy-hiltbrand/)
