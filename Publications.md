@@ -125,7 +125,7 @@
 * [Business Technology, for the Win - Cloud Computing](https://www.linkedin.com/pulse/business-technology-win-cloud-computing-troy-hiltbrand/)
 * [Business Technology, for the Win - Cloud Data Integration](https://www.linkedin.com/pulse/business-technology-win-cloud-data-integration-troy-hiltbrand/)
 * [Business Technology, for the Win - Cloud Artificial Intelligence](https://www.linkedin.com/pulse/business-technology-win-cloud-artificial-troy-hiltbrand/)
-* [https://www.linkedin.com/pulse/business-technology-win-cloud-databases-troy-hiltbrand/](https://www.linkedin.com/pulse/business-technology-win-cloud-databases-troy-hiltbrand/)
+* [Business Technology, for the Win - Cloud Databases](https://www.linkedin.com/pulse/business-technology-win-cloud-databases-troy-hiltbrand/)
 * [Business Technology, for the Win - Data Privacy](https://www.linkedin.com/pulse/business-technology-win-data-privacy-troy-hiltbrand/)
 * [Jazz Up Your Daily Meeting with Brackets](https://www.linkedin.com/pulse/jazz-up-your-daily-meeting-brackets-troy-hiltbrand/)
 * [https://www.linkedin.com/pulse/business-technology-win-customer-relation-crm-troy-hiltbrand/](https://www.linkedin.com/pulse/business-technology-win-customer-relation-crm-troy-hiltbrand/)
