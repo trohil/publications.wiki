@@ -95,6 +95,8 @@
 * [The First Step Is the Hardest: The Path to Advanced Analytics](https://tdwi.org/articles/2016/02/01/path-to-advanced-analytics.aspx)
 
 ## LinkedIn Blog
+* [7 Processes to Save Money with Your Cloud Provider](https://www.linkedin.com/pulse/7-processes-save-money-your-cloud-provider-troy-hiltbrand/)
+* [Great CIOs Learn to Partner with their CFOs](https://www.linkedin.com/pulse/great-cios-learn-partner-cfos-troy-hiltbrand/)
 * [How will the Role of the CIO Evolve in 2023?](https://www.linkedin.com/pulse/how-role-cio-evolve-2023-troy-hiltbrand/)
 * [How to Get Off on the Right Foot as a CIO](https://www.linkedin.com/pulse/how-get-off-right-foot-cio-troy-hiltbrand/)
 * [How to Become More Strategy-Minded?](https://www.linkedin.com/pulse/how-become-more-strategy-minded-troy-hiltbrand/)
