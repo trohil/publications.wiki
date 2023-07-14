@@ -26,6 +26,7 @@
 * [Power and Influence Charting: The Google Way](http://www.crosstalkonline.org/issues/julyaug-2011.html)
 
 ## TDWI Blog
+* [Is Robotic Process Automation Intelligent?](https://tdwi.org/articles/2023/05/08/adv-all-is-robotic-process-automation-intelligent.aspx)
 * [Can Data and Analytics Help Save the World?](https://tdwi.org/articles/2023/04/17/adv-all-can-data-and-analytics-help-save-the-world.aspx)
 * [Three Models Leading the Neural Network Revolution](https://tdwi.org/articles/2023/02/13/adv-all-three-models-leading-neural-network-revolution.aspx)
 * [Distributed Advanced Analytics Through Citizen Data Scientists](https://tdwi.org/articles/2022/11/28/adv-all-distributed-advanced-analytics-through-citizen-data-scientists.aspx)
@@ -96,6 +97,23 @@
 * [The First Step Is the Hardest: The Path to Advanced Analytics](https://tdwi.org/articles/2016/02/01/path-to-advanced-analytics.aspx)
 
 ## LinkedIn Blog
+* [Shifting CIOs Focus from Cost Optimization to Value Creation](https://www.linkedin.com/pulse/shifting-cios-focus-from-cost-optimization-value-troy-hiltbrand/)
+* [Cultivating Talent: A CIO's Guide to Developing Program and Project Management Excellence](https://www.linkedin.com/pulse/cultivating-talent-cios-guide-developing-program-troy-hiltbrand/)
+* [Building Technology Resilience: A Strategic Guide for CIOs](https://www.linkedin.com/pulse/building-technology-resilience-strategic-guide-cios-troy-hiltbrand/)
+* [The Top 10 Emerging Cybersecurity Threats by 2030: A Deep Dive](https://www.linkedin.com/pulse/top-10-emerging-cybersecurity-threats-2030-deep-dive-troy-hiltbrand/)
+* [Supercharging Personal Branding on LinkedIn with AI: ChatGPT, Bard, DALL-E, and Midjourney](https://www.linkedin.com/pulse/supercharging-personal-branding-linkedin-ai-chatgpt-bard-hiltbrand/)
+* [The Value of Experience: Reevaluating Human Capital Management for CIOs](https://www.linkedin.com/pulse/value-experience-reevaluating-human-capital-cios-troy-hiltbrand/)
+* [Driving Business Transformation: The Expertise and Vision of a CIO in Today's Digital Landscape](https://www.linkedin.com/pulse/driving-business-transformation-expertise-vision-cio-todays-troy/)
+* [Building a Machine Learning System: A Comprehensive Guide for CIOs](https://www.linkedin.com/pulse/building-machine-learning-system-comprehensive-guide-cios-hiltbrand/)
+* [Navigating Enterprise-Scale Agile: A Comprehensive Guide for CIOs](https://www.linkedin.com/pulse/navigating-enterprise-scale-agile-comprehensive-guide-troy-hiltbrand/)
+* [The Transformative Potential of Generative AI: Insights for CIOs](https://www.linkedin.com/pulse/transformative-potential-generative-ai-insights-cios-troy-hiltbrand/)
+* [The CIOs Role in Enhancing Customer Experience](https://www.linkedin.com/pulse/cios-role-enhancing-customer-experience-troy-hiltbrand/)
+* [How CIOs Can Leverage Fusion Teams to Drive Digital Initiatives](https://www.linkedin.com/pulse/how-cios-can-leverage-fusion-teams-drive-digital-troy-hiltbrand/)
+* [How Different Compensation Plans Drive Field Representative Behavior](https://www.linkedin.com/pulse/how-different-compensation-plans-drive-field-behavior-troy-hiltbrand/)
+* [Digital Twins: What CIOs Need to Know and Their Impact on Digital Transformation](https://www.linkedin.com/pulse/digital-twins-what-cios-need-know-impact-troy-hiltbrand/)
+* [Data Science Algorithms Every CIO Should Know: Driving Business Value Through Advanced Analytics](https://www.linkedin.com/pulse/data-science-algorithms-every-cio-should-know-driving-troy-hiltbrand/)
+* [What Every CIO Needs to Know About Quantum Computing](https://www.linkedin.com/pulse/what-every-cio-needs-know-quantum-computing-troy-hiltbrand/)
+* [The Crucial Role of Marketing Technology for CIOs in the Modern Business Landscape](https://www.linkedin.com/pulse/crucial-role-marketing-technology-cios-modern-troy-hiltbrand/)
 * [May the Forth Be With You: Imagining Star Wars Characters in Today's IT Landscape](https://www.linkedin.com/pulse/may-forth-you-imagining-star-wars-characters-todays-troy-hiltbrand)
 * [The Role of CIOs in Enhancing Privacy on World Password Day](https://www.linkedin.com/pulse/role-cios-enhancing-privacy-world-password-day-troy-hiltbrand)
 * [Everything I Need to Know About Being a CIO, I Learned from '80s Television Shows](https://www.linkedin.com/pulse/everything-i-need-know-being-cio-learned-from-80s-shows-hiltbrand/)
